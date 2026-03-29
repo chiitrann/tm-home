@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { background: #e8e8e8; display: flex; justify-content: center; padding: 40px; font-family: 'Inter', sans-serif; }
+  @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:0.4} }
+  ::-webkit-scrollbar { display: none; }
+</style>
+</head>
+<body>
+<div style="width:375px;background:#f8f7f5;border-radius:48px;overflow:hidden;border:1px solid #ddd;display:flex;flex-direction:column;box-shadow:0 20px 60px rgba(0,0,0,0.15)">
+
+  <div style="padding:52px 24px 20px">
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:20px">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#666" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      <div style="background:#fff;border:0.5px solid #e8e2d9;border-radius:20px;padding:7px 14px;display:flex;align-items:center;gap:6px">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#1D9E75" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+        <span style="font-size:13px;color:#333;font-weight:500">View Digest</span>
+      </div>
+    </div>
+
+    <p style="font-size:11px;color:#999;margin:0 0 4px">thursday morning</p>
+    <p style="font-size:24px;font-weight:500;color:#1a1a1a;margin:0 0 20px">Hey Swetha 👋</p>
+
+    <p style="font-size:13px;font-weight:500;color:#1a1a1a;margin:0 0 10px">This week</p>
+    <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin-bottom:20px">
+      <div style="background:#fff;border-radius:16px;padding:14px 12px;border:0.5px solid #e8e2d9;text-align:center">
+        <p style="font-size:22px;font-weight:500;color:#1a1a1a;margin:0 0 4px">24</p>
+        <p style="font-size:11px;color:#999;margin:0">memories</p>
+      </div>
+      <div style="background:#fff;border-radius:16px;padding:14px 12px;border:0.5px solid #e8e2d9;text-align:center">
+        <p style="font-size:22px;font-weight:500;color:#1a1a1a;margin:0 0 4px">3.2h</p>
+        <p style="font-size:11px;color:#999;margin:0">recorded</p>
+      </div>
+      <div style="background:#fff;border-radius:16px;padding:14px 12px;border:0.5px solid #e8e2d9;text-align:center">
+        <p style="font-size:22px;font-weight:500;color:#1D9E75;margin:0 0 4px">🔥 5</p>
+        <p style="font-size:11px;color:#999;margin:0">day streak</p>
+      </div>
+    </div>
+
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px">
+      <p style="font-size:13px;font-weight:500;color:#1a1a1a;margin:0">To-Do</p>
+      <p style="font-size:12px;color:#999;margin:0">view all</p>
+    </div>
+    <div style="background:#fff;border-radius:16px;padding:4px 16px;border:0.5px solid #e8e2d9;margin-bottom:20px">
+      <div style="display:flex;align-items:center;gap:10px;padding:11px 0;border-bottom:0.5px solid #f0ede8">
+        <div style="width:16px;height:16px;border-radius:50%;border:1.5px solid #e8e2d9;flex-shrink:0"></div>
+        <p style="font-size:13px;color:#333;margin:0">Share updated Figma components</p>
+      </div>
+      <div style="display:flex;align-items:center;gap:10px;padding:11px 0;border-bottom:0.5px solid #f0ede8">
+        <div style="width:16px;height:16px;border-radius:50%;border:1.5px solid #e8e2d9;flex-shrink:0"></div>
+        <p style="font-size:13px;color:#333;margin:0">Follow up with Daniel on roadmap</p>
+      </div>
+      <div style="display:flex;align-items:center;gap:10px;padding:11px 0">
+        <div style="width:16px;height:16px;border-radius:50%;border:1.5px solid #e8e2d9;flex-shrink:0"></div>
+        <p style="font-size:13px;color:#333;margin:0">Review onboarding analytics</p>
+      </div>
+    </div>
+  </div>
+
+  <div style="padding:0 0 0 24px;margin-bottom:20px">
+    <div style="display:flex;justify-content:space-between;align-items:center;padding-right:24px;margin-bottom:12px">
+      <p style="font-size:13px;font-weight:500;color:#1a1a1a;margin:0">Coming Up</p>
+      <p style="font-size:12px;color:#999;margin:0">view all</p>
+    </div>
+    <div style="display:flex;gap:12px;padding-right:24px;padding-bottom:4px;overflow:hidden">
+
+      <div style="min-width:200px;max-width:200px;background:#fff;border-radius:20px;padding:14px;border:0.5px solid #e8e2d9;flex-shrink:0">
+        <div style="display:flex;gap:8px;margin-bottom:10px">
+          <div style="width:3px;background:#E07B39;border-radius:2px;flex-shrink:0;align-self:stretch"></div>
+          <div>
+            <p style="font-size:13px;font-weight:500;color:#1a1a1a;margin:0 0 2px;line-height:1.3">Design Review</p>
+            <p style="font-size:11px;color:#999;margin:0">12:10PM · in 45 min</p>
+          </div>
+        </div>
+        <p style="font-size:11px;color:#aaa;margin:0 0 10px;line-height:1.4">Last: Q3 design system · 1 open item</p>
+        <div style="display:flex;gap:8px">
+          <div style="flex:1;background:#f0f7f4;border-radius:16px;padding:8px 12px;display:flex;align-items:center;justify-content:center;gap:6px">
+            <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#1D9E75" stroke-width="2.5"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+            <span style="font-size:12px;color:#1D9E75;font-weight:500">Prep</span>
+          </div>
+          <div style="flex:1;background:#1a2e3b;border-radius:16px;padding:8px 12px;display:flex;align-items:center;justify-content:center;gap:6px">
+            <svg width="11" height="11" viewBox="0 0 24 24" fill="white"><path d="M12 1a4 4 0 0 1 4 4v7a4 4 0 0 1-8 0V5a4 4 0 0 1 4-4z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2" stroke="white" stroke-width="2" fill="none"/></svg>
+            <span style="font-size:12px;color:#fff;font-weight:500">Record</span>
+          </div>
+        </div>
+      </div>
+
+      <div style="min-width:200px;max-width:200px;background:#fff;border-radius:20px;padding:14px;border:0.5px solid #e8e2d9;flex-shrink:0">
+        <div style="display:flex;gap:8px;margin-bottom:10px">
+          <div style="width:3px;background:#E07B39;border-radius:2px;flex-shrink:0;align-self:stretch"></div>
+          <div>
+            <p style="font-size:13px;font-weight:500;color:#1a1a1a;margin:0 0 2px;line-height:1.3">Design Sync</p>
+            <p style="font-size:11px;color:#999;margin:0">2:00PM · in 2 hrs</p>
+          </div>
+        </div>
+        <p style="font-size:11px;color:#aaa;margin:0 0 10px;line-height:1.4">No previous notes for this meeting</p>
+        <div style="display:flex;gap:8px">
+          <div style="flex:1;background:#f0f7f4;border-radius:16px;padding:8px 12px;display:flex;align-items:center;justify-content:center;gap:6px">
+            <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#1D9E75" stroke-width="2.5"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+            <span style="font-size:12px;color:#1D9E75;font-weight:500">Prep</span>
+          </div>
+          <div style="flex:1;background:#1a2e3b;border-radius:16px;padding:8px 12px;display:flex;align-items:center;justify-content:center;gap:6px">
+            <svg width="11" height="11" viewBox="0 0 24 24" fill="white"><path d="M12 1a4 4 0 0 1 4 4v7a4 4 0 0 1-8 0V5a4 4 0 0 1 4-4z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2" stroke="white" stroke-width="2" fill="none"/></svg>
+            <span style="font-size:12px;color:#fff;font-weight:500">Record</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <div style="padding:0 24px 16px">
+    <div style="background:#1a2e3b;border-radius:28px;padding:18px 20px;display:flex;align-items:center;justify-content:center;gap:10px">
+      <div style="width:7px;height:7px;border-radius:50%;background:#1D9E75"></div>
+      <span style="font-size:16px;font-weight:500;color:#fff">Capture notes</span>
+    </div>
+  </div>
+
+  <div style="height:0.5px;background:#e8e2d9"></div>
+  <div style="display:flex;background:#f8f7f5;padding:14px 0 32px">
+    <div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:4px">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1D9E75" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+      <span style="font-size:11px;color:#1D9E75;font-weight:500">Home</span>
+    </div>
+    <div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:4px">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#bbb" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+      <span style="font-size:11px;color:#bbb">Notes</span>
+    </div>
+    <div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:4px">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#bbb" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+      <span style="font-size:11px;color:#bbb">Meetings</span>
+    </div>
+    <div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:4px">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#bbb" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+      <span style="font-size:11px;color:#bbb">Chat</span>
+    </div>
+  </div>
+
+</div>
+</body>
+</html>
